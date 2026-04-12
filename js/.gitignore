@@ -1,0 +1,14 @@
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# DBF (si aplica en tu sistema)
+*.dbf
+*.cdx
+*.fpt
+
+# Cache / temporales
+temp/
+cache/
